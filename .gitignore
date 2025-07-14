@@ -73,3 +73,22 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# React Native
+/node_modules/
+/android/.gradle/
+/android/app/build/
+/android/gradle/
+/android/.idea/
+/ios/Pods/
+/ios/build/
+
+# Unity
+/Library/
+/Temp/
+/Obj/
+/Build/
+/builds/
+/UserSettings/
+/Logs/
+/Packages/com.unity.package-manager-ui/
